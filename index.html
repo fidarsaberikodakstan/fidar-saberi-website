@@ -1,1 +1,170 @@
 
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102744">
+<title>فیدار صابری | سامانه مرکزی</title>
+<style>
+:root{--navy:#102744;--gold:#d5ad59;--light:#f4f6fa;--ink:#17283d}
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--light);color:var(--ink);line-height:1.9}
+header{background:var(--navy);color:white;padding:16px 6%;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font-size:21px;font-weight:bold}
+.brand span{color:var(--gold)}
+nav{display:flex;gap:16px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+button,.btn{border:0;border-radius:9px;padding:11px 18px;background:var(--gold);color:#14243a;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block}
+select,input,textarea{font:inherit}
+.hero{background:linear-gradient(130deg,#102744,#244a70);color:white;padding:65px 7%;text-align:center}
+.hero h1{font-size:clamp(27px,5vw,43px);margin:0 0 15px}
+.hero p{max-width:760px;margin:0 auto 25px;color:#e3eaf3}
+section{padding:45px 7%;scroll-margin-top:20px}
+.section-title{text-align:center;margin:0 0 25px;color:var(--navy)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{background:white;border-radius:15px;padding:24px;box-shadow:0 5px 20px #14243a12;border-top:3px solid var(--gold)}
+.card h3{color:var(--navy);margin-top:0}
+.card p{color:#536174}
+.about{background:white}
+.gold{color:var(--gold)}
+.form-wrap{max-width:720px;margin:auto;background:white;padding:25px;border-radius:15px;box-shadow:0 5px 20px #14243a12}
+label{display:block;font-weight:bold;margin:12px 0 5px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #ccd3df;border-radius:8px;background:#fff}
+textarea{min-height:110px}
+.note{font-size:13px;color:#657286}
+footer{background:var(--navy);color:white;text-align:center;padding:25px}
+footer p{margin:4px}
+.lang{background:white;color:var(--navy);padding:8px;border-radius:8px}
+[dir="ltr"] nav{direction:ltr}
+[dir="ltr"] .hero,[dir="ltr"] section{text-align:inherit}
+@media(max-width:600px){header{justify-content:center;text-align:center}nav{justify-content:center}.hero{padding:45px 6%}section{padding:35px 6%}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">فیدار <span>صابری</span></div>
+  <nav>
+    <a href="#home" data-fa="خانه" data-ps="کور" data-en="Home">خانه</a>
+    <a href="#fidar" data-fa="فیدار مرکزی" data-ps="فیدار مرکزي" data-en="Fidar Central">فیدار مرکزی</a>
+    <a href="#arman" data-fa="آرمان تل" data-ps="آرمان ټل" data-en="Arman Tell">آرمان تل</a>
+    <a href="#request" data-fa="درخواست همکاری" data-ps="د همکارۍ غوښتنه" data-en="Apply">درخواست همکاری</a>
+  </nav>
+  <select class="lang" id="language" aria-label="Language">
+    <option value="fa">فارسی</option>
+    <option value="ps">پښتو</option>
+    <option value="en">English</option>
+  </select>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <h1 data-fa="به وب‌سایت رسمی فیدار صابری خوش آمدید"
+      data-ps="د فیدار صابري رسمي وېبپاڼې ته ښه راغلاست"
+      data-en="Welcome to Fidar Saberi Official Website">به وب‌سایت رسمی فیدار صابری خوش آمدید</h1>
+  <p data-fa="فیدار مرکزی؛ سامانه مدیریت و ارائه خدمات مالی و تجاری، همراه با آرمان تل؛ اپلیکیشن خدمات مشتریان."
+     data-ps="فیدار مرکزي؛ د مالي او سوداګریزو خدمتونو د مدیریت سیستم، د آرمان ټل د پېرودونکو اپلېکېشن سره."
+     data-en="Fidar Central: a management platform for financial and business services, alongside Arman Tell, the customer app.">
+     فیدار مرکزی؛ سامانه مدیریت و ارائه خدمات مالی و تجاری، همراه با آرمان تل؛ اپلیکیشن خدمات مشتریان.
+  </p>
+  <a class="btn" href="#fidar" data-fa="آشنایی با مجموعه" data-ps="زموږ پېژندنه" data-en="Discover us">آشنایی با مجموعه</a>
+</section>
+
+<section class="about" id="fidar">
+  <h2 class="section-title" data-fa="سامانه فیدار مرکزی" data-ps="د فیدار مرکزي سیستم" data-en="Fidar Central System">سامانه فیدار مرکزی</h2>
+  <div class="cards">
+    <article class="card">
+      <h3 data-fa="مدیریت یکپارچه" data-ps="یوځای مدیریت" data-en="Integrated Management">مدیریت یکپارچه</h3>
+      <p data-fa="سامانه‌ای برای مدیریت شرکت‌های صرافی، نمایندگی‌ها و کارمندان در یک ساختار مرکزی."
+         data-ps="د صرافۍ شرکتونو، استازولیو او کارکوونکو د مدیریت لپاره مرکزي سیستم."
+         data-en="A central platform for managing exchange companies, representatives and employees.">سامانه‌ای برای مدیریت شرکت‌های صرافی، نمایندگی‌ها و کارمندان در یک ساختار مرکزی.</p>
+    </article>
+    <article class="card">
+      <h3 data-fa="مدیریت خدمات" data-ps="د خدمتونو مدیریت" data-en="Service Management">مدیریت خدمات</h3>
+      <p data-fa="سامان‌دهی عملیات و خدمات مجموعه در چارچوب دسترسی‌ها و مدیریت مرکزی."
+         data-ps="د مرکزي مدیریت او لاسرسي له مخې د خدمتونو او چارو تنظیم."
+         data-en="Organizing operations and services under central management and access controls.">سامان‌دهی عملیات و خدمات مجموعه در چارچوب دسترسی‌ها و مدیریت مرکزی.</p>
+    </article>
+    <article class="card">
+      <h3 data-fa="کنترل مرکزی" data-ps="مرکزي کنټرول" data-en="Central Control">کنترل مرکزی</h3>
+      <p data-fa="مدیریت و نظارت بر بخش‌های زیرمجموعه از طریق ساختار مرکزی فیدار صابری."
+         data-ps="د فیدار صابري د مرکزي جوړښت له لارې پر اړوندو برخو مدیریت او څارنه."
+         data-en="Managing and supervising connected services through Fidar Saberi's central structure.">مدیریت و نظارت بر بخش‌های زیرمجموعه از طریق ساختار مرکزی فیدار صابری.</p>
+    </article>
+  </div>
+</section>
+
+<section id="arman">
+  <h2 class="section-title" data-fa="اپلیکیشن آرمان تل" data-ps="د آرمان ټل اپلېکېشن" data-en="Arman Tell App">اپلیکیشن آرمان تل</h2>
+  <div class="card">
+    <h3 data-fa="خدمات مشتریان" data-ps="د پېرودونکو خدمتونه" data-en="Customer Services">خدمات مشتریان</h3>
+    <p data-fa="آرمان تل اپلیکیشن مشتری‌محور و زیرمجموعه سامانه فیدار مرکزی است. این اپلیکیشن برای دسترسی مشتریان به خدمات حواله، صندوق دیجیتال و خدمات شارژ و بسته‌ها طراحی شده است. مدیریت و کنترل آن از فیدار مرکزی انجام می‌شود."
+       data-ps="آرمان ټل د پېرودونکو لپاره اپلېکېشن دی او د فیدار مرکزي سیستم برخه ده. پېرودونکي د حوالې، ډیجیټل صندوق، چارج او بستو خدمتونو ته لاسرسی لري. مدیریت او کنټرول یې د فیدار مرکزي له لارې کېږي."
+       data-en="Arman Tell is a customer-focused app under Fidar Central. It is designed to give customers access to remittance, digital wallet, mobile top-up and package services. It is managed and controlled through Fidar Central.">
+       آرمان تل اپلیکیشن مشتری‌محور و زیرمجموعه سامانه فیدار مرکزی است. این اپلیکیشن برای دسترسی مشتریان به خدمات حواله، صندوق دیجیتال و خدمات شارژ و بسته‌ها طراحی شده است. مدیریت و کنترل آن از فیدار مرکزی انجام می‌شود.
+    </p>
+  </div>
+</section>
+
+<section class="about" id="request">
+  <h2 class="section-title" data-fa="درخواست عضویت و همکاری" data-ps="د غړیتوب او همکارۍ غوښتنه" data-en="Membership & Partnership Request">درخواست عضویت و همکاری</h2>
+  <div class="form-wrap">
+    <p data-fa="برای اعلام درخواست خود، اطلاعات زیر را تکمیل کنید."
+       data-ps="د خپلې غوښتنې لپاره لاندې معلومات ډک کړئ."
+       data-en="Fill in the information below to express your request.">برای اعلام درخواست خود، اطلاعات زیر را تکمیل کنید.</p>
+    <form id="requestForm">
+      <label data-fa="نوع درخواست" data-ps="د غوښتنې ډول" data-en="Request type">نوع درخواست</label>
+      <select required>
+        <option value="" data-fa="انتخاب کنید" data-ps="غوره کړئ" data-en="Select">انتخاب کنید</option>
+        <option data-fa="عضویت در آرمان تل" data-ps="په آرمان ټل کې غړیتوب" data-en="Arman Tell membership">عضویت در آرمان تل</option>
+        <option data-fa="همکاری با فیدار مرکزی" data-ps="له فیدار مرکزي سره همکاري" data-en="Fidar Central partnership">همکاری با فیدار مرکزی</option>
+        <option data-fa="درخواست نمایندگی" data-ps="د استازولۍ غوښتنه" data-en="Representative application">درخواست نمایندگی</option>
+        <option data-fa="شرکت صرافی" data-ps="د صرافۍ شرکت" data-en="Exchange company">شرکت صرافی</option>
+      </select>
+      <label data-fa="نام و نام خانوادگی" data-ps="نوم او تخلص" data-en="Full name">نام و نام خانوادگی</label>
+      <input required autocomplete="name">
+      <label data-fa="شماره تماس" data-ps="د اړیکې شمېره" data-en="Phone number">شماره تماس</label>
+      <input type="tel" required autocomplete="tel">
+      <label data-fa="کشور یا شهر" data-ps="هېواد یا ښار" data-en="Country or city">کشور یا شهر</label>
+      <input>
+      <label data-fa="توضیحات" data-ps="نور معلومات" data-en="Details">توضیحات</label>
+      <textarea></textarea>
+      <button type="submit" data-fa="ثبت درخواست" data-ps="غوښتنه ثبت کړئ" data-en="Submit request">ثبت درخواست</button>
+      <p class="note" data-fa="فرم در این نسخه نمایشی است و هنوز درخواست را به سرور ارسال نمی‌کند. پس از راه‌اندازی بخش امن دریافت درخواست‌ها، این قسمت فعال خواهد شد."
+         data-ps="دا فورم اوس یوازې د نمونې لپاره دی او غوښتنه سرور ته نه لېږي. د خوندي سیستم له جوړېدو وروسته به فعال شي."
+         data-en="This form is a preview and does not yet send requests to a server. It will be activated after secure request handling is configured.">
+         فرم در این نسخه نمایشی است و هنوز درخواست را به سرور ارسال نمی‌کند. پس از راه‌اندازی بخش امن دریافت درخواست‌ها، این قسمت فعال خواهد شد.
+      </p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p><strong>فیدار صابری | Fidar Saberi</strong></p>
+  <p data-fa="سامانه فیدار مرکزی و اپلیکیشن آرمان تل"
+     data-ps="د فیدار مرکزي سیستم او د آرمان ټل اپلېکېشن"
+     data-en="Fidar Central System and Arman Tell App">سامانه فیدار مرکزی و اپلیکیشن آرمان تل</p>
+  <p>© <span id="year"></span> Fidar Saberi</p>
+</footer>
+
+<script>
+const language=document.getElementById('language');
+function setLanguage(lang){
+  document.documentElement.lang=lang;
+  document.documentElement.dir=lang==='en'?'ltr':'rtl';
+  document.querySelectorAll('[data-fa]').forEach(el=>{
+    const value=el.dataset[lang];
+    if(value!==undefined) el.textContent=value;
+  });
+}
+language.addEventListener('change',()=>setLanguage(language.value));
+document.getElementById('requestForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  alert(language.value==='en'?'The request form is not active yet.':language.value==='ps'?'دا فورم لا فعال شوی نه دی.':'این فرم هنوز به سامانه دریافت درخواست متصل نشده است.');
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
