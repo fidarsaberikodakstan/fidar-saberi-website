@@ -1,154 +1,126 @@
-
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#102744">
-<title>فیدار صابری | سامانه مرکزی</title>
+<meta name="description" content="فیدار صابری؛ سامانه مرکزی مدیریت خدمات مالی و تجاری و آرمان تل، اپلیکیشن خدمات مشتریان.">
+<meta name="keywords" content="فیدار صابری, فیدار مرکزی, آرمان تل, حواله, صرافی, نمایندگی">
+<title>فیدار صابری | سامانه فیدار مرکزی و آرمان تل</title>
 <style>
-:root{--navy:#102744;--gold:#d5ad59;--light:#f4f6fa;--ink:#17283d}
+:root{--navy:#102744;--navy2:#244a70;--gold:#d5ad59;--light:#f4f6fa;--ink:#17283d;--muted:#59697d;--white:#fff}
 *{box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--light);color:var(--ink);line-height:1.9}
-header{background:var(--navy);color:white;padding:16px 6%;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.brand{font-size:21px;font-weight:bold}
-.brand span{color:var(--gold)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:14px}
+header{position:sticky;top:0;z-index:10;background:var(--navy);color:white;padding:13px 6%;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;box-shadow:0 3px 14px #08182b22}
+.brand{font-size:21px;font-weight:bold;white-space:nowrap}.brand span{color:var(--gold)}
+nav{display:flex;gap:16px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-size:14px}nav a:hover{color:var(--gold)}
 button,.btn{border:0;border-radius:9px;padding:11px 18px;background:var(--gold);color:#14243a;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block}
-select,input,textarea{font:inherit}
-.hero{background:linear-gradient(130deg,#102744,#244a70);color:white;padding:65px 7%;text-align:center}
-.hero h1{font-size:clamp(27px,5vw,43px);margin:0 0 15px}
-.hero p{max-width:760px;margin:0 auto 25px;color:#e3eaf3}
-section{padding:45px 7%;scroll-margin-top:20px}
-.section-title{text-align:center;margin:0 0 25px;color:var(--navy)}
+.btn.secondary{background:transparent;color:white;border:1px solid #ffffff99;margin-inline-start:8px}
+select,input,textarea{font:inherit}.lang{background:white;color:var(--navy);padding:8px;border-radius:8px;border:0}
+.hero{background:linear-gradient(130deg,var(--navy),var(--navy2));color:white;padding:68px 7%;text-align:center}
+.hero h1{font-size:clamp(27px,5vw,43px);margin:0 0 15px}.hero p{max-width:790px;margin:0 auto 25px;color:#e3eaf3}
+section{padding:48px 7%;scroll-margin-top:85px}.section-title{text-align:center;margin:0 0 12px;color:var(--navy)}
+.section-intro{text-align:center;max-width:820px;margin:0 auto 28px;color:var(--muted)}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
 .card{background:white;border-radius:15px;padding:24px;box-shadow:0 5px 20px #14243a12;border-top:3px solid var(--gold)}
-.card h3{color:var(--navy);margin-top:0}
-.card p{color:#536174}
-.about{background:white}
-.gold{color:var(--gold)}
+.card h3{color:var(--navy);margin-top:0}.card p{color:#536174;margin-bottom:0}
+.about{background:white}.soft{background:#edf1f6}.gold{color:var(--gold)}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;max-width:900px;margin:auto}
+.contact-item{background:white;padding:20px;border-radius:12px;border:1px solid #e3e8ef;overflow-wrap:anywhere}
+.contact-item strong{display:block;color:var(--navy);margin-bottom:5px}
+.contact-item a{color:#1b5b91;text-decoration:none}
 .form-wrap{max-width:720px;margin:auto;background:white;padding:25px;border-radius:15px;box-shadow:0 5px 20px #14243a12}
-label{display:block;font-weight:bold;margin:12px 0 5px}
-input,select,textarea{width:100%;padding:12px;border:1px solid #ccd3df;border-radius:8px;background:#fff}
-textarea{min-height:110px}
-.note{font-size:13px;color:#657286}
-footer{background:var(--navy);color:white;text-align:center;padding:25px}
-footer p{margin:4px}
-.lang{background:white;color:var(--navy);padding:8px;border-radius:8px}
-[dir="ltr"] nav{direction:ltr}
-[dir="ltr"] .hero,[dir="ltr"] section{text-align:inherit}
-@media(max-width:600px){header{justify-content:center;text-align:center}nav{justify-content:center}.hero{padding:45px 6%}section{padding:35px 6%}}
+label{display:block;font-weight:bold;margin:12px 0 5px}input,select,textarea{width:100%;padding:12px;border:1px solid #ccd3df;border-radius:8px;background:#fff}
+textarea{min-height:110px}.note{font-size:13px;color:#657286}.form-status{font-size:14px;color:#245b3a;margin-top:12px}
+footer{background:var(--navy);color:white;text-align:center;padding:25px}footer p{margin:4px}
+[dir="ltr"] nav{direction:ltr}[dir="ltr"] .hero{text-align:center}[dir="ltr"] section{text-align:inherit}
+[dir="ltr"] .btn.secondary{margin-inline-start:8px}
+@media(max-width:700px){header{justify-content:center;text-align:center}nav{justify-content:center}.hero{padding:45px 6%}section{padding:38px 6%}}
 </style>
 </head>
 <body>
-
 <header>
   <div class="brand">فیدار <span>صابری</span></div>
-  <nav>
+  <nav aria-label="Main navigation">
     <a href="#home" data-fa="خانه" data-ps="کور" data-en="Home">خانه</a>
     <a href="#fidar" data-fa="فیدار مرکزی" data-ps="فیدار مرکزي" data-en="Fidar Central">فیدار مرکزی</a>
     <a href="#arman" data-fa="آرمان تل" data-ps="آرمان ټل" data-en="Arman Tell">آرمان تل</a>
-    <a href="#request" data-fa="درخواست همکاری" data-ps="د همکارۍ غوښتنه" data-en="Apply">درخواست همکاری</a>
+    <a href="#request" data-fa="درخواست همکاری" data-ps="د همکارۍ غوښتنه" data-en="Partnership">درخواست همکاری</a>
+    <a href="#contact" data-fa="تماس با ما" data-ps="اړیکه" data-en="Contact">تماس با ما</a>
   </nav>
   <select class="lang" id="language" aria-label="Language">
-    <option value="fa">فارسی</option>
-    <option value="ps">پښتو</option>
-    <option value="en">English</option>
+    <option value="fa">فارسی</option><option value="ps">پښتو</option><option value="en">English</option>
   </select>
 </header>
-
 <main>
 <section class="hero" id="home">
-  <h1 data-fa="به وب‌سایت رسمی فیدار صابری خوش آمدید"
-      data-ps="د فیدار صابري رسمي وېبپاڼې ته ښه راغلاست"
-      data-en="Welcome to Fidar Saberi Official Website">به وب‌سایت رسمی فیدار صابری خوش آمدید</h1>
-  <p data-fa="فیدار مرکزی؛ سامانه مدیریت و ارائه خدمات مالی و تجاری، همراه با آرمان تل؛ اپلیکیشن خدمات مشتریان."
-     data-ps="فیدار مرکزي؛ د مالي او سوداګریزو خدمتونو د مدیریت سیستم، د آرمان ټل د پېرودونکو اپلېکېشن سره."
-     data-en="Fidar Central: a management platform for financial and business services, alongside Arman Tell, the customer app.">
-     فیدار مرکزی؛ سامانه مدیریت و ارائه خدمات مالی و تجاری، همراه با آرمان تل؛ اپلیکیشن خدمات مشتریان.
-  </p>
-  <a class="btn" href="#fidar" data-fa="آشنایی با مجموعه" data-ps="زموږ پېژندنه" data-en="Discover us">آشنایی با مجموعه</a>
+  <h1 data-fa="به وب‌سایت رسمی فیدار صابری خوش آمدید" data-ps="د فیدار صابري رسمي وېبپاڼې ته ښه راغلاست" data-en="Welcome to Fidar Saberi Official Website">به وب‌سایت رسمی فیدار صابری خوش آمدید</h1>
+  <p data-fa="فیدار مرکزی؛ ساختار مدیریتی خدمات مالی و تجاری، همراه با آرمان تل؛ اپلیکیشن خدمات مشتریان. یک مجموعه با مدیریت مرکزی، دسترسی‌های مشخص و خدمات سامان‌دهی‌شده." data-ps="فیدار مرکزي د مالي او سوداګریزو خدمتونو د مدیریت جوړښت دی، چې د آرمان ټل د پېرودونکو اپلېکېشن ورسره مل دی. دا مجموعه د مرکزي مدیریت، ټاکلو لاسرسيونو او منظم خدمتونو پر بنسټ کار کوي." data-en="Fidar Central is a management platform for financial and business services, alongside Arman Tell, the customer services app. The ecosystem is built around central oversight, defined access and organized services.">فیدار مرکزی؛ ساختار مدیریتی خدمات مالی و تجاری، همراه با آرمان تل؛ اپلیکیشن خدمات مشتریان. یک مجموعه با مدیریت مرکزی، دسترسی‌های مشخص و خدمات سامان‌دهی‌شده.</p>
+  <a class="btn" href="#fidar" data-fa="آشنایی با فیدار مرکزی" data-ps="له فیدار مرکزي سره پېژندنه" data-en="Discover Fidar Central">آشنایی با فیدار مرکزی</a>
+  <a class="btn secondary" href="#contact" data-fa="ارتباط با ما" data-ps="له موږ سره اړیکه" data-en="Contact us">ارتباط با ما</a>
 </section>
 
 <section class="about" id="fidar">
   <h2 class="section-title" data-fa="سامانه فیدار مرکزی" data-ps="د فیدار مرکزي سیستم" data-en="Fidar Central System">سامانه فیدار مرکزی</h2>
+  <p class="section-intro" data-fa="فیدار مرکزی برای مدیریت و نظارت بر شرکت‌های صرافی، نمایندگی‌ها و کارمندان در یک ساختار هماهنگ طراحی شده است. هر نمایندگی دارای دفتر مالی مستقل است و دسترسی به اطلاعات و عملیات بر اساس نقش و مجوزهای تعیین‌شده انجام می‌شود." data-ps="فیدار مرکزي د صرافۍ شرکتونو، استازولیو او کارکوونکو د همغږي مدیریت او څارنې لپاره جوړ شوی دی. هره استازولي خپلواک مالي دفتر لري او معلوماتو او چارو ته لاسرسی د ټاکل شوي رول او اجازې له مخې کېږي." data-en="Fidar Central is designed to coordinate and oversee exchange companies, representatives and employees within one management structure. Each representative office maintains an independent financial ledger, while access to information and operations is controlled by assigned roles and permissions.">فیدار مرکزی برای مدیریت و نظارت بر شرکت‌های صرافی، نمایندگی‌ها و کارمندان در یک ساختار هماهنگ طراحی شده است. هر نمایندگی دارای دفتر مالی مستقل است و دسترسی به اطلاعات و عملیات بر اساس نقش و مجوزهای تعیین‌شده انجام می‌شود.</p>
   <div class="cards">
-    <article class="card">
-      <h3 data-fa="مدیریت یکپارچه" data-ps="یوځای مدیریت" data-en="Integrated Management">مدیریت یکپارچه</h3>
-      <p data-fa="سامانه‌ای برای مدیریت شرکت‌های صرافی، نمایندگی‌ها و کارمندان در یک ساختار مرکزی."
-         data-ps="د صرافۍ شرکتونو، استازولیو او کارکوونکو د مدیریت لپاره مرکزي سیستم."
-         data-en="A central platform for managing exchange companies, representatives and employees.">سامانه‌ای برای مدیریت شرکت‌های صرافی، نمایندگی‌ها و کارمندان در یک ساختار مرکزی.</p>
-    </article>
-    <article class="card">
-      <h3 data-fa="مدیریت خدمات" data-ps="د خدمتونو مدیریت" data-en="Service Management">مدیریت خدمات</h3>
-      <p data-fa="سامان‌دهی عملیات و خدمات مجموعه در چارچوب دسترسی‌ها و مدیریت مرکزی."
-         data-ps="د مرکزي مدیریت او لاسرسي له مخې د خدمتونو او چارو تنظیم."
-         data-en="Organizing operations and services under central management and access controls.">سامان‌دهی عملیات و خدمات مجموعه در چارچوب دسترسی‌ها و مدیریت مرکزی.</p>
-    </article>
-    <article class="card">
-      <h3 data-fa="کنترل مرکزی" data-ps="مرکزي کنټرول" data-en="Central Control">کنترل مرکزی</h3>
-      <p data-fa="مدیریت و نظارت بر بخش‌های زیرمجموعه از طریق ساختار مرکزی فیدار صابری."
-         data-ps="د فیدار صابري د مرکزي جوړښت له لارې پر اړوندو برخو مدیریت او څارنه."
-         data-en="Managing and supervising connected services through Fidar Saberi's central structure.">مدیریت و نظارت بر بخش‌های زیرمجموعه از طریق ساختار مرکزی فیدار صابری.</p>
-    </article>
+    <article class="card"><h3 data-fa="مدیریت یکپارچه" data-ps="یوځای مدیریت" data-en="Integrated Management">مدیریت یکپارچه</h3><p data-fa="مدیریت شرکت‌های صرافی، نمایندگی‌ها و کارمندان در چارچوب یک ساختار مرکزی و هماهنگ." data-ps="د صرافۍ شرکتونو، استازولیو او کارکوونکو مدیریت په یوه مرکزي او همغږي جوړښت کې." data-en="Manage exchange companies, representative offices and employees through one coordinated central structure.">مدیریت شرکت‌های صرافی، نمایندگی‌ها و کارمندان در چارچوب یک ساختار مرکزی و هماهنگ.</p></article>
+    <article class="card"><h3 data-fa="دفتر مالی مستقل" data-ps="خپلواک مالي دفتر" data-en="Independent Accounts">دفتر مالی مستقل</h3><p data-fa="برای هر نمایندگی، سوابق و حساب‌های مالی مستقل در نظر گرفته می‌شود تا اطلاعات مالی نمایندگی‌ها با یکدیگر مخلوط نشود." data-ps="د هرې استازولۍ لپاره جلا مالي حسابونه او ریکارډونه ساتل کېږي، څو د استازولیو مالي معلومات سره ګډ نه شي." data-en="Each representative office has separate financial records and accounts, keeping its financial information distinct from other offices.">برای هر نمایندگی، سوابق و حساب‌های مالی مستقل در نظر گرفته می‌شود تا اطلاعات مالی نمایندگی‌ها با یکدیگر مخلوط نشود.</p></article>
+    <article class="card"><h3 data-fa="مدیریت حواله‌ها" data-ps="د حوالو مدیریت" data-en="Remittance Coordination">مدیریت حواله‌ها</h3><p data-fa="سامان‌دهی روند حواله میان نمایندگی‌ها با ثبت عملیات و رعایت استقلال حساب‌های مالی هر نمایندگی." data-ps="د استازولیو ترمنځ د حوالو بهیر تنظیمول، د معاملو ثبت او د هرې استازولۍ د مالي حسابونو خپلواکي ساتل." data-en="Coordinate remittances between representative offices while recording transactions and preserving each office’s independent accounts.">سامان‌دهی روند حواله میان نمایندگی‌ها با ثبت عملیات و رعایت استقلال حساب‌های مالی هر نمایندگی.</p></article>
+    <article class="card"><h3 data-fa="مدیریت دسترسی‌ها" data-ps="د لاسرسي مدیریت" data-en="Access Management">مدیریت دسترسی‌ها</h3><p data-fa="تعیین سطح دسترسی مدیران و کارمندان و نظارت بر بخش‌های زیرمجموعه بر اساس مسئولیت‌ها و مجوزها." data-ps="د مدیرانو او کارکوونکو د لاسرسي کچې ټاکل او د مسؤلیتونو او اجازو له مخې د اړوندو برخو څارنه." data-en="Set access levels for managers and employees, and supervise connected units according to responsibilities and permissions.">تعیین سطح دسترسی مدیران و کارمندان و نظارت بر بخش‌های زیرمجموعه بر اساس مسئولیت‌ها و مجوزها.</p></article>
   </div>
 </section>
 
 <section id="arman">
   <h2 class="section-title" data-fa="اپلیکیشن آرمان تل" data-ps="د آرمان ټل اپلېکېشن" data-en="Arman Tell App">اپلیکیشن آرمان تل</h2>
-  <div class="card">
-    <h3 data-fa="خدمات مشتریان" data-ps="د پېرودونکو خدمتونه" data-en="Customer Services">خدمات مشتریان</h3>
-    <p data-fa="آرمان تل اپلیکیشن مشتری‌محور و زیرمجموعه سامانه فیدار مرکزی است. این اپلیکیشن برای دسترسی مشتریان به خدمات حواله، صندوق دیجیتال و خدمات شارژ و بسته‌ها طراحی شده است. مدیریت و کنترل آن از فیدار مرکزی انجام می‌شود."
-       data-ps="آرمان ټل د پېرودونکو لپاره اپلېکېشن دی او د فیدار مرکزي سیستم برخه ده. پېرودونکي د حوالې، ډیجیټل صندوق، چارج او بستو خدمتونو ته لاسرسی لري. مدیریت او کنټرول یې د فیدار مرکزي له لارې کېږي."
-       data-en="Arman Tell is a customer-focused app under Fidar Central. It is designed to give customers access to remittance, digital wallet, mobile top-up and package services. It is managed and controlled through Fidar Central.">
-       آرمان تل اپلیکیشن مشتری‌محور و زیرمجموعه سامانه فیدار مرکزی است. این اپلیکیشن برای دسترسی مشتریان به خدمات حواله، صندوق دیجیتال و خدمات شارژ و بسته‌ها طراحی شده است. مدیریت و کنترل آن از فیدار مرکزی انجام می‌شود.
-    </p>
+  <p class="section-intro" data-fa="آرمان تل بخش مشتری‌محور این مجموعه و زیرمجموعه سامانه فیدار مرکزی است. مدیریت و کنترل این اپلیکیشن از طریق فیدار مرکزی انجام می‌شود." data-ps="آرمان ټل د دې ټولګې د پېرودونکو برخه او د فیدار مرکزي سیستم تر چتر لاندې اپلېکېشن دی. مدیریت او کنټرول یې د فیدار مرکزي له لارې ترسره کېږي." data-en="Arman Tell is the customer-facing app within this ecosystem and operates under Fidar Central. Its management and oversight are handled through Fidar Central.">آرمان تل بخش مشتری‌محور این مجموعه و زیرمجموعه سامانه فیدار مرکزی است. مدیریت و کنترل این اپلیکیشن از طریق فیدار مرکزی انجام می‌شود.</p>
+  <div class="cards">
+    <article class="card"><h3 data-fa="خدمات حواله" data-ps="د حوالې خدمتونه" data-en="Remittance Services">خدمات حواله</h3><p data-fa="دسترسی مشتریان به خدمات حواله و پیگیری عملیات مرتبط، مطابق امکانات فعال‌شده." data-ps="د فعالو امکاناتو له مخې د حوالې خدمتونو او اړوندو معاملو ته د پېرودونکو لاسرسی." data-en="Customer access to remittance services and related transaction information, subject to available features.">دسترسی مشتریان به خدمات حواله و پیگیری عملیات مرتبط، مطابق امکانات فعال‌شده.</p></article>
+    <article class="card"><h3 data-fa="صندوق دیجیتال" data-ps="ډیجیټل صندوق" data-en="Digital Wallet">صندوق دیجیتال</h3><p data-fa="امکان استفاده از خدمات صندوق دیجیتال در چارچوب امکانات و مقررات سامانه." data-ps="د سیستم د امکاناتو او اصولو په چوکاټ کې د ډیجیټل صندوق له خدمتونو ګټه اخیستل." data-en="Access digital wallet services within the platform’s available features and rules.">امکان استفاده از خدمات صندوق دیجیتال در چارچوب امکانات و مقررات سامانه.</p></article>
+    <article class="card"><h3 data-fa="شارژ و بسته‌ها" data-ps="چارج او بستې" data-en="Top-ups & Packages">شارژ و بسته‌ها</h3><p data-fa="دسترسی به خدمات شارژ موبایل و بسته‌های ارتباطی، در صورت ارائه و فعال بودن سرویس." data-ps="د خدمت د وړاندې کېدو او فعالېدو په صورت کې د موبایل چارج او مخابراتي بستو ته لاسرسی." data-en="Access mobile top-ups and communication packages where these services are available and enabled.">دسترسی به خدمات شارژ موبایل و بسته‌های ارتباطی، در صورت ارائه و فعال بودن سرویس.</p></article>
   </div>
 </section>
 
 <section class="about" id="request">
   <h2 class="section-title" data-fa="درخواست عضویت و همکاری" data-ps="د غړیتوب او همکارۍ غوښتنه" data-en="Membership & Partnership Request">درخواست عضویت و همکاری</h2>
+  <p class="section-intro" data-fa="اگر مشتری، شرکت صرافی یا متقاضی نمایندگی هستید، درخواست خود را از طریق فرم زیر برای ما آماده کنید." data-ps="که پېرودونکی، د صرافۍ شرکت یا د استازولۍ غوښتونکی یاست، خپله غوښتنه د لاندې فورم له لارې چمتو کړئ." data-en="Whether you are a customer, exchange company or prospective representative, use the form below to prepare your request.">اگر مشتری، شرکت صرافی یا متقاضی نمایندگی هستید، درخواست خود را از طریق فرم زیر برای ما آماده کنید.</p>
   <div class="form-wrap">
-    <p data-fa="برای اعلام درخواست خود، اطلاعات زیر را تکمیل کنید."
-       data-ps="د خپلې غوښتنې لپاره لاندې معلومات ډک کړئ."
-       data-en="Fill in the information below to express your request.">برای اعلام درخواست خود، اطلاعات زیر را تکمیل کنید.</p>
     <form id="requestForm">
-      <label data-fa="نوع درخواست" data-ps="د غوښتنې ډول" data-en="Request type">نوع درخواست</label>
-      <select required>
+      <label for="requestType" data-fa="نوع درخواست" data-ps="د غوښتنې ډول" data-en="Request type">نوع درخواست</label>
+      <select id="requestType" required>
         <option value="" data-fa="انتخاب کنید" data-ps="غوره کړئ" data-en="Select">انتخاب کنید</option>
-        <option data-fa="عضویت در آرمان تل" data-ps="په آرمان ټل کې غړیتوب" data-en="Arman Tell membership">عضویت در آرمان تل</option>
-        <option data-fa="همکاری با فیدار مرکزی" data-ps="له فیدار مرکزي سره همکاري" data-en="Fidar Central partnership">همکاری با فیدار مرکزی</option>
-        <option data-fa="درخواست نمایندگی" data-ps="د استازولۍ غوښتنه" data-en="Representative application">درخواست نمایندگی</option>
-        <option data-fa="شرکت صرافی" data-ps="د صرافۍ شرکت" data-en="Exchange company">شرکت صرافی</option>
+        <option value="membership" data-fa="عضویت در آرمان تل" data-ps="په آرمان ټل کې غړیتوب" data-en="Arman Tell membership">عضویت در آرمان تل</option>
+        <option value="partnership" data-fa="همکاری با فیدار مرکزی" data-ps="له فیدار مرکزي سره همکاري" data-en="Fidar Central partnership">همکاری با فیدار مرکزی</option>
+        <option value="representative" data-fa="درخواست نمایندگی" data-ps="د استازولۍ غوښتنه" data-en="Representative application">درخواست نمایندگی</option>
+        <option value="exchange" data-fa="شرکت صرافی" data-ps="د صرافۍ شرکت" data-en="Exchange company">شرکت صرافی</option>
       </select>
-      <label data-fa="نام و نام خانوادگی" data-ps="نوم او تخلص" data-en="Full name">نام و نام خانوادگی</label>
-      <input required autocomplete="name">
-      <label data-fa="شماره تماس" data-ps="د اړیکې شمېره" data-en="Phone number">شماره تماس</label>
-      <input type="tel" required autocomplete="tel">
-      <label data-fa="کشور یا شهر" data-ps="هېواد یا ښار" data-en="Country or city">کشور یا شهر</label>
-      <input>
-      <label data-fa="توضیحات" data-ps="نور معلومات" data-en="Details">توضیحات</label>
-      <textarea></textarea>
-      <button type="submit" data-fa="ثبت درخواست" data-ps="غوښتنه ثبت کړئ" data-en="Submit request">ثبت درخواست</button>
-      <p class="note" data-fa="فرم در این نسخه نمایشی است و هنوز درخواست را به سرور ارسال نمی‌کند. پس از راه‌اندازی بخش امن دریافت درخواست‌ها، این قسمت فعال خواهد شد."
-         data-ps="دا فورم اوس یوازې د نمونې لپاره دی او غوښتنه سرور ته نه لېږي. د خوندي سیستم له جوړېدو وروسته به فعال شي."
-         data-en="This form is a preview and does not yet send requests to a server. It will be activated after secure request handling is configured.">
-         فرم در این نسخه نمایشی است و هنوز درخواست را به سرور ارسال نمی‌کند. پس از راه‌اندازی بخش امن دریافت درخواست‌ها، این قسمت فعال خواهد شد.
-      </p>
+      <label for="fullName" data-fa="نام و نام خانوادگی" data-ps="نوم او تخلص" data-en="Full name">نام و نام خانوادگی</label><input id="fullName" required autocomplete="name">
+      <label for="phone" data-fa="شماره تماس" data-ps="د اړیکې شمېره" data-en="Phone number">شماره تماس</label><input id="phone" type="tel" required autocomplete="tel">
+      <label for="city" data-fa="کشور یا شهر" data-ps="هېواد یا ښار" data-en="Country or city">کشور یا شهر</label><input id="city">
+      <label for="details" data-fa="توضیحات" data-ps="نور معلومات" data-en="Details">توضیحات</label><textarea id="details"></textarea>
+      <button type="submit" data-fa="ارسال درخواست از طریق واتساپ" data-ps="غوښتنه د واټساپ له لارې لېږل" data-en="Send request via WhatsApp">ارسال درخواست از طریق واتساپ</button>
+      <p class="note" data-fa="با زدن دکمه، متن درخواست در واتساپ آماده می‌شود. برای ارسال نهایی باید پیام را در واتساپ تأیید و ارسال کنید. این فرم اطلاعات را در وب‌سایت ذخیره نمی‌کند." data-ps="د تڼۍ په کېکاږلو سره به د غوښتنې متن په واټساپ کې چمتو شي. د لېږلو لپاره باید پیغام په واټساپ کې تایید او واستوئ. دا فورم معلومات په وېبپاڼه کې نه ساتي." data-en="The button prepares your request in WhatsApp. You must review and send the message in WhatsApp. This form does not store information on the website.">با زدن دکمه، متن درخواست در واتساپ آماده می‌شود. برای ارسال نهایی باید پیام را در واتساپ تأیید و ارسال کنید. این فرم اطلاعات را در وب‌سایت ذخیره نمی‌کند.</p>
+      <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
     </form>
   </div>
 </section>
-</main>
 
+<section id="contact">
+  <h2 class="section-title" data-fa="تماس با فیدار صابری" data-ps="له فیدار صابري سره اړیکه" data-en="Contact Fidar Saberi">تماس با فیدار صابری</h2>
+  <p class="section-intro" data-fa="برای دریافت اطلاعات، پشتیبانی یا پیگیری درخواست همکاری، از راه‌های ارتباطی زیر استفاده کنید." data-ps="د معلوماتو، ملاتړ یا د همکارۍ غوښتنې د تعقیب لپاره له لاندې لارو اړیکه ونیسئ." data-en="For information, support or partnership enquiries, contact us through the details below.">برای دریافت اطلاعات، پشتیبانی یا پیگیری درخواست همکاری، از راه‌های ارتباطی زیر استفاده کنید.</p>
+  <div class="contact-grid">
+    <div class="contact-item"><strong>WhatsApp</strong><a href="https://wa.me/989300281216" target="_blank" rel="noopener">+98 930 028 1216</a></div>
+    <div class="contact-item"><strong>Telegram</strong><span dir="ltr">+93 731 763 545</span><p class="note" data-fa="برای ارتباط در تلگرام، شماره را جست‌وجو کنید." data-ps="په ټېلېګرام کې د اړیکې لپاره شمېره ولټوئ." data-en="Search this number in Telegram to contact us.">برای ارتباط در تلگرام، شماره را جست‌وجو کنید.</p></div>
+    <div class="contact-item"><strong>Email</strong><a href="mailto:fidar.moradi.saberi@gmail.com">fidar.moradi.saberi@gmail.com</a></div>
+  </div>
+</section>
+</main>
 <footer>
   <p><strong>فیدار صابری | Fidar Saberi</strong></p>
-  <p data-fa="سامانه فیدار مرکزی و اپلیکیشن آرمان تل"
-     data-ps="د فیدار مرکزي سیستم او د آرمان ټل اپلېکېشن"
-     data-en="Fidar Central System and Arman Tell App">سامانه فیدار مرکزی و اپلیکیشن آرمان تل</p>
+  <p data-fa="سامانه فیدار مرکزی و اپلیکیشن آرمان تل" data-ps="د فیدار مرکزي سیستم او د آرمان ټل اپلېکېشن" data-en="Fidar Central System and Arman Tell App">سامانه فیدار مرکزی و اپلیکیشن آرمان تل</p>
   <p>© <span id="year"></span> Fidar Saberi</p>
 </footer>
-
 <script>
 const language=document.getElementById('language');
 function setLanguage(lang){
@@ -162,7 +134,17 @@ function setLanguage(lang){
 language.addEventListener('change',()=>setLanguage(language.value));
 document.getElementById('requestForm').addEventListener('submit',e=>{
   e.preventDefault();
-  alert(language.value==='en'?'The request form is not active yet.':language.value==='ps'?'دا فورم لا فعال شوی نه دی.':'این فرم هنوز به سامانه دریافت درخواست متصل نشده است.');
+  const lang=language.value;
+  const type=document.getElementById('requestType');
+  const typeText=type.options[type.selectedIndex].dataset[lang] || type.value;
+  const name=document.getElementById('fullName').value.trim();
+  const phone=document.getElementById('phone').value.trim();
+  const city=document.getElementById('city').value.trim();
+  const details=document.getElementById('details').value.trim();
+  const labels=lang==='en'?['Request','Name','Phone','Country/City','Details']:lang==='ps'?['د غوښتنې ډول','نوم','د اړیکې شمېره','هېواد/ښار','معلومات']:['نوع درخواست','نام','شماره تماس','کشور/شهر','توضیحات'];
+  const message=[labels[0]+': '+typeText,labels[1]+': '+name,labels[2]+': '+phone,city?labels[3]+': '+city:'',details?labels[4]+': '+details:''].filter(Boolean).join('\n');
+  document.getElementById('formStatus').textContent=lang==='en'?'WhatsApp is opening with your request. Review it and press Send.':lang==='ps'?'ستاسو غوښتنه په واټساپ کې پرانیستل کېږي؛ بیا یې وګورئ او د لېږلو تڼۍ کېکاږئ.':'درخواست شما در واتساپ باز می‌شود؛ آن را بررسی کنید و سپس دکمه ارسال را بزنید.';
+  window.open('https://wa.me/989300281216?text='+encodeURIComponent(message),'_blank','noopener');
 });
 document.getElementById('year').textContent=new Date().getFullYear();
 </script>
